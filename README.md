@@ -45,6 +45,19 @@ page can start one, so on the web the decoding stays off the app's thread. On th
 plugin answers the page's camera permission request on the host side. That last part is what usually stops a webview from scanning on Linux: WebKitGTK denies a
 media request the embedder does not handle.
 
+### Other scanners
+
+Platforms each package declares on pub.dev, December 2026:
+
+| Package | Android | iOS | macOS | Web | Windows | Linux |
+| --- | :-: | :-: | :-: | :-: | :-: | :-: |
+| universal_barcode_scanner | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| [mobile_scanner](https://pub.dev/packages/mobile_scanner) | ✓ | ✓ | ✓ | ✓ | | |
+| [flutter_zxing](https://pub.dev/packages/flutter_zxing) | ✓ | ✓ | ✓¹ | ✓ | ✓¹ | ✓¹ |
+| [simple_barcode_scanner](https://pub.dev/packages/simple_barcode_scanner) | ✓ | ✓ | | ✓ | ✓ | |
+
+¹ The camera needs [`camera_desktop`](https://pub.dev/packages/camera_desktop), added by the app.
+
 ## Install
 
 ```sh

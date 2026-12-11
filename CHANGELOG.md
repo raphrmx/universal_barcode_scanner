@@ -1,5 +1,11 @@
 # Universal Barcode Scanner Versions
 
+## 2.4.1
+
+### Changed
+
+- The README compares platform support with other scanners on pub.dev.
+
 ## 2.4.0
 
 ### Changed
