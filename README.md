@@ -52,11 +52,14 @@ Platforms each package declares on pub.dev, December 2026:
 | Package | Android | iOS | macOS | Web | Windows | Linux |
 | --- | :-: | :-: | :-: | :-: | :-: | :-: |
 | universal_barcode_scanner | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| [mobile_scanner](https://pub.dev/packages/mobile_scanner) | ✓ | ✓ | ✓ | ✓ | | |
+| [mobile_scanner](https://pub.dev/packages/mobile_scanner) | ✓ | ✓ | ✓ | ✓² | | |
 | [flutter_zxing](https://pub.dev/packages/flutter_zxing) | ✓ | ✓ | ✓¹ | ✓ | ✓¹ | ✓¹ |
 | [simple_barcode_scanner](https://pub.dev/packages/simple_barcode_scanner) | ✓ | ✓ | | ✓ | ✓ | |
 
-¹ The camera needs [`camera_desktop`](https://pub.dev/packages/camera_desktop), added by the app.
+¹ The camera needs [`camera_desktop`](https://pub.dev/packages/camera_desktop), added by the app.<br>
+² Where the browser has no barcode detector, Firefox and Chrome on Windows or Linux among them,
+the decoder is downloaded from the jsDelivr CDN at run time. No image analysis or scan window on the
+web.
 
 ## Install
 
