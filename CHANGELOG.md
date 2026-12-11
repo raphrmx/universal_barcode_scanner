@@ -4,7 +4,7 @@
 
 ### Changed
 
-- The README compares platform support with other scanners on pub.dev.
+- The README compares platforms and features with other scanners on pub.dev.
 
 ## 2.4.0
 

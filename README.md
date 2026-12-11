@@ -61,6 +61,17 @@ Platforms each package declares on pub.dev, December 2026:
 the decoder is downloaded from the jsDelivr CDN at run time. No image analysis or scan window on the
 web.
 
+What each package offers, from its own documentation, December 2026:
+
+| Features | universal_barcode_scanner | mobile_scanner | flutter_zxing | simple_barcode_scanner |
+| --- | :-: | :-: | :-: | :-: |
+| Ready-made scanner screen | ✅ | ❌ | ✅ | ✅ |
+| Camera embedded in your own layout | ✅ | ✅ | ✅ | 🟠 Android only |
+| Torch, zoom and camera buttons, built in | ✅ | ❌ | ✅ | 🟠 phones only |
+| Codes read from an image | ✅ | 🟠 not on the web | ✅ | ❌ |
+| What a code holds, as Dart types: Wi‑Fi, contact, link… | ✅ | 🟠 not on the web | ✅ | ❌ |
+| Google's and Apple's own decoders on phones | ✅ | ✅ | ❌ | ✅ |
+
 ## Install
 
 ```sh
