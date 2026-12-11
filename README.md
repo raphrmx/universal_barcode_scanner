@@ -25,6 +25,10 @@ one entry point.
 
 ## Platforms
 
+For comparison, as of December 2026: `mobile_scanner` scans on Android, iOS, macOS and web,
+`simple_barcode_scanner` on Android, iOS, Windows and web. `flutter_zxing` covers all six too, with
+zxing-cpp on every platform, where this package keeps the native scanners on Android, iOS and macOS.
+
 | Platform | How it scans | Embedded view |
 | --- | --- | --- |
 | Android | Native, CameraX and ML Kit | Native view |
