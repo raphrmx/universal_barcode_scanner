@@ -45,7 +45,7 @@ page can start one, so on the web the decoding stays off the app's thread. On th
 plugin answers the page's camera permission request on the host side. That last part is what usually stops a webview from scanning on Linux: WebKitGTK denies a
 media request the embedder does not handle.
 
-### Other scanners
+### Other scanners compare
 
 Platforms each package declares on pub.dev, December 2026:
 
@@ -63,18 +63,14 @@ web.
 
 What each package offers, from its own documentation, December 2026:
 
-| Features | universal_barcode_scanner | mobile_scanner | flutter_zxing | simple_barcode_scanner |
-| --- | :-: | :-: | :-: | :-: |
-| Embedded view | ✅ | ✅ | ✅ | 🟠³ |
-| Ready-made scanner screen | ✅ | ❌ | ✅ | ✅ |
-| Torch, zoom and camera buttons | ✅ | ❌ | ✅ | 🟠⁴ |
-| Read an image | ✅ | 🟠⁵ | ✅ | ❌ |
-| Code content as Dart types (Wi‑Fi, contact, link…) | ✅ | 🟠⁵ | ✅ | ❌ |
-| Google's and Apple's decoders on phones | ✅ | ✅ | ❌ | ✅ |
-
-³ Android only.<br>
-⁴ Torch and camera switch, on phones only.<br>
-⁵ Not on the web.
+| Feature | universal_barcode_scanner | mobile_scanner | flutter_zxing | simple_barcode_scanner |
+|--------------------------------------------------------| :-: | :-: | :-: | :-: |
+| Ready-made scanner screen                              | ✅ | ❌ | ✅ | ✅ |
+| Camera embedded in your own layout                     | ✅ | ✅ | ✅ | 🟠 Android only |
+| Torch, zoom and camera buttons, built in               | ✅ | ❌ | ✅ | 🟠 phones only |
+| Codes read from an image                               | ✅ | 🟠 not on the web | ✅ | ❌ |
+| What a code holds, as Dart types: Wi‑Fi, contact, link… | ✅ | 🟠 not on the web | ✅ | ❌ |
+| Google's and Apple's own decoders on phones            | ✅ | ✅ | ❌ | ✅ |
 
 ## Install
 
