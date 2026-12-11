@@ -65,12 +65,16 @@ What each package offers, from its own documentation, December 2026:
 
 | Features | universal_barcode_scanner | mobile_scanner | flutter_zxing | simple_barcode_scanner |
 | --- | :-: | :-: | :-: | :-: |
+| Embedded view | ✅ | ✅ | ✅ | 🟠³ |
 | Ready-made scanner screen | ✅ | ❌ | ✅ | ✅ |
-| Camera embedded in your own layout | ✅ | ✅ | ✅ | 🟠 Android only |
-| Torch, zoom and camera buttons, built in | ✅ | ❌ | ✅ | 🟠 phones only |
-| Codes read from an image | ✅ | 🟠 not on the web | ✅ | ❌ |
-| What a code holds, as Dart types: Wi‑Fi, contact, link… | ✅ | 🟠 not on the web | ✅ | ❌ |
-| Google's and Apple's own decoders on phones | ✅ | ✅ | ❌ | ✅ |
+| Torch, zoom and camera buttons | ✅ | ❌ | ✅ | 🟠⁴ |
+| Read an image | ✅ | 🟠⁵ | ✅ | ❌ |
+| Code content as Dart types (Wi‑Fi, contact, link…) | ✅ | 🟠⁵ | ✅ | ❌ |
+| Google's and Apple's decoders on phones | ✅ | ✅ | ❌ | ✅ |
+
+³ Android only.<br>
+⁴ Torch and camera switch, on phones only.<br>
+⁵ Not on the web.
 
 ## Install
 
